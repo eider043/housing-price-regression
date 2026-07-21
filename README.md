@@ -76,5 +76,5 @@ python main.py
 ```
 
 ## Autor
-**Eider** — Cientifico de Datos y Estadistico  
+**Eider** — Cientifico de Datos  
 [![Fiverr](https://img.shields.io/badge/Fiverr-Contrátame-1DBF73?logo=fiverr)](https://www.fiverr.com/datadriveneider)
